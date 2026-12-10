@@ -122,6 +122,12 @@ A = A_d; B = B_d; C = C_d; D = D_d;
 
 % check_pendulum_model(A_c, B_c)
 
+%% --- Save to a .mat file ---
+
+save('pendulum_model.mat', ...
+     'Ac', 'Bc', 'Cc', 'Dc', ...
+     'Ad', 'Bd', 'Cd', 'Dd', 'ts');
+
 function check_pendulum_model(A_c, B_c)
     %CHECK_PENDULUM_MODEL  Verify A_c,B_c against the Appendix A ODEs.
     %   Pass your matrices in; every test prints PASS or FAIL.
@@ -195,5 +201,3 @@ function check_pendulum_model(A_c, B_c)
     fprintf('TEST 5  symbolic vs numeric max error = %.3e  ', err);
     if err < 1e-9, disp('PASS'); else, disp('FAIL'); end
 end
-
-%% --- Constraints ---
