@@ -1,2 +1,7 @@
 # Control_Project
-lets get it guys
+## MPC
+Just run the setup file
+Open the QLabs pendulum and then run the simulink
+
+## PID
+*Rohan you write here*
