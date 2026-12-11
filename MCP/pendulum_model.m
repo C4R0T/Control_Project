@@ -121,7 +121,6 @@ R = 1;
 % Input constraints
 umax = 10;
 dumax = 0.1;
-alpha_max = deg2rad(10);
 
 
 %% --- Save to a .mat file ---

@@ -15,7 +15,8 @@ yalmip('clear');
 nx = 4;                  % Number of states
 nu = 1;                  % Number of control inputs
 
-N = 30;                  % Prediction horizon
+N = 300;                  % Prediction horizon
+
 
 Q = diag([10 100 1 1]);  % State weighting matrix
 R = 1;                   % Input weighting matrix
@@ -29,7 +30,7 @@ R = 1;                   % Input weighting matrix
 umax = 5;                % Maximum motor voltage [V]
 umin = -umax;
 
-dumax = 0.1;             % Maximum voltage change [V/sample]
+dumax = 10;             % Maximum voltage change [V/sample]
 dumin = -dumax;
 
 % Existing Simulink voltage limit is +/-10 V
