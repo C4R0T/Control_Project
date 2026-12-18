@@ -1,0 +1,2 @@
+runID,umax_V,dumax_V_per_sample,samples,stable,peak_u_V,rms_u_V,peak_du_V_per_sample,du_95th_percentile_V_per_sample,magnitude_active_samples,rate_active_samples,rate_activation_if_1p5_samples,rate_activation_if_1_samples,rate_activation_if_0p5_samples
+B0_baseline,5,10,5000,1,5.0,4.027721063320415,4.999999999993213,1.5380979186282182,2188,0,311,1136,2337

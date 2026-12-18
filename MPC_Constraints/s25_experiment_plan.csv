@@ -1,0 +1,9 @@
+runID,study,umax_V,dumax_V_per_sample,N,Pscale,notes
+B0_baseline,baseline,5,10,50,1,Existing team N50_P1 run copied as baseline; verify same plant and controller setup
+M3_umax3,magnitude,3,10,50,1,Change magnitude limit only
+M2_umax2,magnitude,2,10,50,1,Change magnitude limit only; stop if repeated loss of balance
+R15_dumax15,rate,5,1.5,50,1,Chosen near baseline 95th percentile so activation should be visible
+R1_dumax1,rate,5,1,50,1,Stronger rate limit
+R05_dumax05,rate,5,0.5,50,1,Strict rate limit; run only after safer rate tests
+C31_umax3_dumax1,combined,3,1,50,1,Combined constraints
+C205_umax2_dumax05,combined,2,0.5,50,1,Most restrictive; optional if previous tests remain stable
